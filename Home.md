@@ -7,7 +7,10 @@ ProgrammingProject
 > A simple arcade jumper game created with [AndEngine](https://github.com/nicolasgramlich/AndEngine).
 
 ### Description
-A simple arcade jumper game where the goal is to reach the other side while avoiding obstacles or the red floors. The player will allways move to the right, with only the option to jump. The score will be equal to the x position of the player object. There will be only one life each run. And for now, there will be no upgrades (like boosts, extra points etc). There will be no highscores, only some kind of reward when a level is completed (if possible, with Google Play Game Services).
+A simple arcade jumper game where the goal is to reach the other side while avoiding obstacles or the red floors. The player will allways move to the right, with only the option to jump. The score will be equal to the x position of the player object. There will be only one life each run. And for now, there will be no upgrades (like boosts, extra points etc). There will be no highscores, only some kind of reward when a level is completed (if possible, with Google Play Game Services). A counter for the number of tries for each level is a possibility when there is still time available.
+
+### Minimum viable product
+The minimum viable product should consist of a MenuScene, a GameScene with at least one level, an OptionsScene and a StatsScene. When possible a level selector could be included for more levels and integration with the Google Play Game Services. A counter for the number of tries for each level is another potential feature to be implemented.
 
 ### Preliminary sketch
 ##### MenuScene
