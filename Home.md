@@ -14,13 +14,14 @@ The minimum viable product should consist of a MenuScene, a GameScene with at le
 
 ### Preliminary sketch
 ##### MenuScene
-![MenuScene](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/MenuScene.PNG)
+![MenuScene](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/doc/MenuScene.PNG)
 
 ##### GameScene
-![GameScene](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/GameScene.PNG)
+![GameScene](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/doc/GameScene.PNG)
 
 ##### OptionsScene
-![OptionsScene](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/OptionsScene.PNG)
+![OptionsScene](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/doc/OptionsScene.PNG)
+
 
 ### Decomposing the problem
 The application can be decomposed into three main parts:
