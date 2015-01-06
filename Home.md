@@ -33,8 +33,8 @@ The GameScene can also be decomposed into three main parts:
 The player and the different gameobjects will be loaded into the physicsworld where the physics of this world will be applied (like gravity). 
 
 ### APIs
-AndEngine GLES 2 branch and the AndEnginePhysicsBox2DExtension.
-(Google Play Game Services)
+* AndEngine GLES 2 branch and the AndEnginePhysicsBox2DExtension.
+* (Google Play Game Services)
 
 ### Potential problems
 A potential issue is the limited documentation of AndEngine.
