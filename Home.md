@@ -6,6 +6,9 @@ ProgrammingProject
 
 > A simple arcade jumper game created with [AndEngine](https://github.com/nicolasgramlich/AndEngine).
 
+### Description
+A simple arcade jumper game where the goal is to reach the other side while avoiding obstacles or the red floors. The player will allways move to the right, with only the option to jump. The score will be equal to the x position of the player object. There will be only one life each run. And for now, there will be no upgrades (like boosts, extra points etc). There will be no highscores, only a badge or some other kind of reward when a level is completed.
+
 ### Preliminary sketch
 ##### MenuScene
 ![MenuScene](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/MenuScene.PNG)
