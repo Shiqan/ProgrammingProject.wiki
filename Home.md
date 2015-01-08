@@ -57,5 +57,5 @@ The player and the different GameObjects will be loaded into the physicsworld wh
 A potential issue is the limited documentation of AndEngine.
 
 ### Similar applications
-* [The impossible game](http://flukedude.com/theimpossiblegame/)
-* [Geometry Dash](https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=nl)
+* [The impossible game](http://flukedude.com/theimpossiblegame/){:target="_blank"}
+* [Geometry Dash](https://play.google.com/store/apps/details?id=com.robtopx.geometryjump&hl=nl){:target="_blank"}
