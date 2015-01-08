@@ -16,6 +16,7 @@ The minimum viable product should consist of a MenuScene, a GameScene with at le
 ##### Overview
 ![overview](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/doc/overview.PNG)
 
+##### Scenes
 ![MenuScene](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/doc/MenuScene.PNG)
 
 ![GameScene](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/doc/StatsScene.PNG)  
@@ -39,14 +40,14 @@ When the game is completed, a layer will appear showing 100% is reached.
 The application can be decomposed into three main parts:
 * ResourceManager (handling loading/unloading of the resources like images, sounds, fonts etc).
 * SceneManager (handling switching of scenes).
-* Scenes (MenuScene, OptionsScene, StatsScene and GameScene).
+* Scenes (MenuScene, OptionsScene, StatsScene and GameScene). 
 
 The GameScene can also be decomposed into three main parts:
 * PhysicsWorld
 * Player
 * GameObjects
 
-The player and the different gameobjects will be loaded into the physicsworld where the physics of this world will be applied (like gravity). 
+The player and the different GameObjects will be loaded into the physicsworld where the physics of this world will be applied (like gravity). 
 
 ### APIs
 * AndEngine GLES 2 branch and the AndEnginePhysicsBox2DExtension.
