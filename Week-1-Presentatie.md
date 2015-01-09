@@ -1,1 +1,1 @@
-[![IMAGE ALT TEXT HERE](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/doc/week1/screenshot.png)](https://github.com/Shiqan/ProgrammingProject/blob/master/doc/week1/Screencast.mp4)
+![Screenshot](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/doc/week1/screenshot.png)
