@@ -5,6 +5,7 @@
 * Switching from scenes to activities
 * Level Design 
 * Graphic design
+* Music editing
 
 ##### Tuesday 13-01
 ##### Wednesday 14-01
