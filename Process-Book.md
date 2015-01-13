@@ -10,7 +10,6 @@
 ##### Tuesday 13-01
 * Completely switched to activities
 * Graphic design (floors)
-* Level Design (floors)
 * Implemented new buttons
 
 ##### Wednesday 14-01
