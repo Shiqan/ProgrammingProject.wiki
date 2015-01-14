@@ -1,6 +1,3 @@
-ProgrammingProject
-==================
-
 ###### Ferron Saan
 ###### 10386831
 
