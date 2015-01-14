@@ -1,13 +1,13 @@
 #  Week 2
+> Nick
 ###### Documentation 
-Redelijk goed, LevelLoader geen comments.
+Everything is well commented except for the LevelLoader. Most of the names are consistent, however not across files.
 
 ###### Presentation
-Old code is present, paar formatting inconsistenties.
-te lange regels.
+Some old code is still present. The line lenght is way too long and some inconsistencies with the brackets of the for loops and indentation. But generally well-structured.
 
 ###### Algorithms
-Hele grote activity
+The GameActivity is huge, this could be splitted into different parts (e.g the levelLoader).
 
 ###### Structure
-Decomposition
+Some part of the code are re-used, like button listeners this could be handled by one listener instead.
