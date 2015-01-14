@@ -13,6 +13,7 @@
 
 ##### Wednesday 14-01
 * Level Design (ending)
+* Fixed instant death on restart bug
 * Improved collision detection
 
 ##### Thursday 15-01
