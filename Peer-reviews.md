@@ -1,6 +1,4 @@
-# Peer reviews
-
-#### Week 2
+#  Week 2
 ###### Documentation
 ###### Presentation
 ###### Algorithms
