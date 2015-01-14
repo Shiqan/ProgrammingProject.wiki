@@ -1,5 +1,5 @@
 #  Week 2
-> Nick
+> Nick  
 ###### Documentation 
 Everything is well commented except for the LevelLoader. Most of the names are consistent, however not across files.
 
