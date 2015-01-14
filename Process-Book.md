@@ -9,10 +9,14 @@
 
 ##### Tuesday 13-01
 * Completely switched to activities
+* Level Design (floors)
 * Graphic design (floors)
 * Implemented new buttons
 
 ##### Wednesday 14-01
+* Level Design (ending)
+* Improved collision detection
+
 ##### Thursday 15-01
 ##### Friday 16-01
 ##### Weekend 17/18-01
