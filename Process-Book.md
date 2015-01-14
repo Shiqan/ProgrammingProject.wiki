@@ -1,4 +1,4 @@
-## Week 2
+# Week 2
 ##### Monday 12-01
 * Switching from scenes to activities
 * Level Design (boxes)
