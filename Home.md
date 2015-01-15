@@ -11,6 +11,8 @@ A simple arcade jumper game where the goal is to reach the other side while avoi
 The minimum viable product should consist of a MenuScene, a GameScene with at least one level, an OptionsScene and a StatsScene. When possible a level selector could be included for more levels and integration with the Google Play Game Services. A counter for the number of tries for each level is another potential feature to be implemented.
 
 ### Preliminary sketch
+_Switched from scenes and one activity (BaseGameActivity) to multiple Actvitities for the sake of simplicity.
+Every Scene below is now a Activity._
 ##### Overview
 ![overview](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/doc/overview.PNG)
 
@@ -37,10 +39,11 @@ When the game is completed, a layer will appear showing 100% is reached.
 ### Decomposing the problem
 The application can be decomposed into three main parts:
 * ResourceManager (handling loading/unloading of the resources like images, sounds, fonts etc).
-* SceneManager (handling switching of scenes).
-* Scenes (MenuScene, OptionsScene, StatsScene and GameScene). 
+* ~~SceneManager (handling switching of scenes).~~
+* ~~Scenes (MenuScene, OptionsScene, StatsScene and GameScene).~~
+* Activities (MainActivity, OptionsActivity, StatsActivity and GameActivity).
 
-The GameScene can also be decomposed into three main parts:
+The GameActivity can also be decomposed into three main parts:
 * PhysicsWorld
 * Player
 * GameObjects
