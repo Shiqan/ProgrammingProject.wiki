@@ -17,8 +17,13 @@
 * Tried to improve collision detection
 
 ##### Thursday 15-01
-* Tried to improve collision detection
-* 
+* Improved collision detection
+* Small tweaks to level design
+* Created tutorial at start
 
 ##### Friday 16-01
+* Added new fonts
+* Fixed bug at levelcompletion
+* Another adjustment to collision detection
+
 ##### Weekend 17/18-01
