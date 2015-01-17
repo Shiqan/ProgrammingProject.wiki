@@ -27,3 +27,6 @@
 * Another adjustment to collision detection
 
 ##### Weekend 17/18-01
+* UserDataManager (SharedPreferences)
+* Adjustment to collsion detection
+* Show score
