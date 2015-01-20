@@ -1,3 +1,19 @@
+# Week 3
+##### Monday 19-01
+* Implemented Google Play Game Services
+
+##### Tuesday 20-01
+* Continued with Google Services
+
+##### Wednesday 21-01n
+
+##### Thursday 22-01
+
+##### Friday 23-01
+
+##### Weekend 24/25-01
+
+
 # Week 2
 ##### Monday 12-01
 * Switching from scenes to activities
