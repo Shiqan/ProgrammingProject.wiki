@@ -1,4 +1,8 @@
 #  Week 2
+> Jelles
+The lenght of some lines is too long. Some part could use more comments but overall it is wel structured and commented. 
+
+#  Week 2
 > Nick  (& Casper)
 
 ###### Documentation 
