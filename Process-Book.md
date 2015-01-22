@@ -5,9 +5,12 @@
 ##### Tuesday 20-01
 * Continued with Google Services
 
-##### Wednesday 21-01n
+##### Wednesday 21-01
+* Google Services buttons etc
+* New design MainActivity
 
 ##### Thursday 22-01
+* Google Services connection failed dialogs
 
 ##### Friday 23-01
 
