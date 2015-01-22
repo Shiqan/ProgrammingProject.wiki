@@ -6,11 +6,13 @@
 * Continued with Google Services
 
 ##### Wednesday 21-01
-* Google Services buttons etc
+* Added Google Services buttons etc
 * New design MainActivity
 
 ##### Thursday 22-01
 * Google Services connection failed dialogs
+* Fixed non stop dialogs after failed connection to Google Services
+* Added animation at MainActivity
 
 ##### Friday 23-01
 
