@@ -15,9 +15,13 @@
 * Added animation at MainActivity
 
 ##### Friday 23-01
+* Added music at MainActivity
+* Added LevelSelectorActivity
 
 ##### Weekend 24/25-01
-
+* Created level 2
+* LevelSelectorActivity desig
+* Modified everything for multiple levels
 
 # Week 2
 ##### Monday 12-01
