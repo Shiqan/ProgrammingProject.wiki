@@ -20,7 +20,7 @@
 
 ##### Weekend 24/25-01
 * Created level 2
-* LevelSelectorActivity desig
+* LevelSelectorActivity design
 * Modified everything for multiple levels
 
 # Week 2
