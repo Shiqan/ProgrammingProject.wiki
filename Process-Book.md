@@ -1,3 +1,14 @@
+# Week 4
+##### Monday 26-01
+* Finished level 2
+* Started refactoring
+
+##### Tuesday 27-01
+##### Wednesday 28-01
+##### Thursday 29-01
+##### Friday 30-01
+
+
 # Week 3
 ##### Monday 19-01
 * Implemented Google Play Game Services
