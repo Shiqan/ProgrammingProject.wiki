@@ -1,7 +1,17 @@
 #  Week 2
 > Jelles  
 
-The lenght of some lines is too long. Some part could use more comments but overall it is wel structured and commented. 
+###### Documentation 
+Some part could use more comments but overall it is wel structured and commented. 
+
+###### Presentation
+The lenght of some lines is too long. But nice headers by the classes and activities.
+
+###### Algorithms
+Some function are nested in others, like dialogs inside onclicklisteners. This makes it harder to read.
+
+###### Structure
+Some parts are re-used such as onclicklisteners of buttons. Might be easier to implement only one. And Google Api is the same in two activities, maybe this can be handled in one.
 
 #  Week 2
 > Nick  (& Casper)
