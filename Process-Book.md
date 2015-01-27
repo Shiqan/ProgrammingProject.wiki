@@ -4,6 +4,9 @@
 * Started refactoring
 
 ##### Tuesday 27-01
+* Discovered Out of Memory error on lower end devices (heap size issues probably)
+* Reduced heap size by 10 mb
+
 ##### Wednesday 28-01
 ##### Thursday 29-01
 ##### Friday 30-01
