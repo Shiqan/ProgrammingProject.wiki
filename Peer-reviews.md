@@ -1,3 +1,15 @@
+#  Week 3
+> Rukshar
+
+Names consistent
+Some headers are missing
+Lines are too long
+Some classes are too long
+Deep nesting of some functions
+
+
+
+
 #  Week 2
 > Jelles  
 
