@@ -1,11 +1,18 @@
 #  Week 3
 > Rukshar
 
-Names consistent
-Some headers are missing
-Lines are too long
-Some classes are too long
-Deep nesting of some functions
+###### Documentation 
+The variable names are consistent, except for the resourcemanager where an underscore is used instead of capital letters. And in some classes there are no headers used.
+
+###### Presentation
+The lenght of some lines is too long, as well as the GameActivity.
+
+###### Algorithms
+Deep nesting of some functions, like the onDie of Player.
+
+###### Structure
+Google Api is repeated in two activities.
+
 
 
 
