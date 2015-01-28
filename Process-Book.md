@@ -8,6 +8,9 @@
 * Reduced heap size by 10 mb
 
 ##### Wednesday 28-01
+* Reduced app size by 40 mb (from mp3 to ogg with 8000 Hz and 8 bitrate).
+* Refactored
+
 ##### Thursday 29-01
 ##### Friday 30-01
 
