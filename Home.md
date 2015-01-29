@@ -7,7 +7,17 @@
 ### Description
 A simple arcade jumper game where the goal is to reach the other side while avoiding obstacles or the red floors. The player will allways move to the right, with only the option to jump. The score will be equal to the x position of the player object. There will be only one life each run. And for now, there will be no upgrades (like boosts, extra points etc). There will be no highscores, only some kind of reward when a level is completed (if possible, with Google Play Game Services). A counter for the number of tries for each level is a possibility when there is still time available.
 
-### Minimum viable product
+### Key decisions
+* Switching from one AndEngine activity and Scenes to only activities  
+ This way is was easier to implement simple buttons and toggles. Also, a levelselector was much easier to create. However, I did regret this decision when implementing Google Services because these services could not be passed to another activity (achievement unlocks would show up in main activity and thus invisible in game activity). It is much easier to use the Google Services with only one activity.
+
+* Removing OptionsScene/OptionsActivity  
+I decided to remove the Options and add these to the home screen instead. This way, not everything is tucked away within other activities.
+
+* Minimal API from 8 to 11  
+When testing my app on an older device I discoverd an Out of Memory Error. After some investigation I suspect it had something to do with the heap size of my app. I succeeded in reducing the heap with 10 mb by rearranging the atlasses used in ResourceManager. Still, this error occured and I found an option for the manifest: largeHeap="true". This solved the issue but I was forced to switch to 11. Due to time constraints I was not able to test another possible solution, namely changing to a SpriteBatch for my boxes. This should reduce the heap size as well.
+
+### Minimum viable product  
 The minimum viable product should consist of a MenuScene, a GameScene with at least one level, an OptionsScene and a StatsScene. When possible a level selector could be included for more levels and integration with the Google Play Game Services. A counter for the number of tries for each level is another potential feature to be implemented.
 
 ### Preliminary sketch
@@ -23,7 +33,7 @@ Every Scene below is now a Activity._
 Stats will be saved in SharedPreferences.
 
 ![OptionsScene](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/doc/OptionsScene.PNG)  
-Settings will be saved in SharedPreferences.
+*** REMOVED *** Settings will be saved in SharedPreferences.
 
 ![GameScene](https://raw.githubusercontent.com/Shiqan/ProgrammingProject/master/doc/GameScene.PNG)
 
